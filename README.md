@@ -23,7 +23,7 @@ An unofficial Windows port of [SnowTale](https://github.com/zeyu-snowtale/SnowTa
 
 ## 下载安装
 
-1. 到 [Releases](https://github.com/Adventures63/SnowTale-Windows/releases) 下载 `桌面飘雪SnowTale_Windows版_v1.0.zip`（约 86 MB）。
+1. 到 [Releases](https://github.com/Adventures63/SnowTale-Windows/releases) 下载 `SnowTale-Windows-v1.0.zip`（约 86 MB）。
 2. 解压，双击 `桌面飘雪SnowTale.exe`，桌面就开始下雪。不用安装，也不用另装 .NET。
 3. exe 没有数字签名，Windows 可能提示"Windows 已保护你的电脑"，点"更多信息"，再点"仍要运行"。
 4. 屏幕右下角托盘里的雪花图标：左键打开控制面板，右键暂停或退出。
